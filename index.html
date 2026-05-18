@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Person Object</title>
+</head>
+<body>
+
+<h2>Original Object Properties</h2>
+<div id="before"></div>
+
+<h2>Object After Deleting age</h2>
+<div id="after"></div>
+
+<script>
+var Person = {
+    firstName: "Tony",
+    lastName: "Lee",
+    age: 50,
+    eyeColor: "Blue"
+};
+
+// 顯示原本資料
+let beforeText = "";
+for (let key in Person) {
+    beforeText += key + ": " + Person[key] + "<br>";
+}
+document.getElementById("before").innerHTML = beforeText;
+
+// 刪除 age
+delete Person.age;
+
+// 顯示刪除後資料
+let afterText = "";
+for (let key in Person) {
+    afterText += key + ": " + Person[key] + "<br>";
+}
+document.getElementById("after").innerHTML = afterText;
+</script>
+
+</body>
+</html>
